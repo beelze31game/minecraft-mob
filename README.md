@@ -3,3 +3,5 @@ Atlas communautaire Minecraft Java 1.21.4. Déposer les fichiers à la racine du
 
 ## V2
 21 illustrations générées, stockées localement dans assets/mobs/. Ce ne sont pas des captures officielles du jeu.
+
+V3 : interface et 21 fiches en FR/EN/AR/RU/ES/IT. Choix local et RTL arabe. Aperçu Open Graph commun.
